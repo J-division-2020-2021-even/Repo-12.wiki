@@ -1,5 +1,7 @@
  # Engineering Exploration
 ## Team 12
+### WELCOMES YOU TO THE PROJECT !
+
 ### Design Team Information:
 ### Instructor: Shri. Vinay Talageri
 ### Members:
