@@ -1,3 +1,3 @@
-### NEED STATEMENT
-Pattern Drawing Bot## 
-### Introduction About Pattern Drawing Bot
+### NEED STATEMENT: Pattern Drawing Bot
+
+### Introduction to Pattern Drawing Bot
