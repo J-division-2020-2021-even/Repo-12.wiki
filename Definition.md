@@ -9,14 +9,14 @@
 |4.|How machine should operate? Battery connected or connected to electricity?|Connected to electricity |O|
 |5.|What kind of patterns you want the machine to draw?|Shapes (Squares, Triangles, Rectangles)|F|
 |6.|Should be the machine automatic or manual?| Automatic |O|
-|7.|Which colour patterns  you want the machine to draw?| Blue, Metallic grey, Red |O|
+|7.|Which color patterns you want the machine to draw?| Blue, Metallic grey, Red |O|
 |8.|How fast you want the machine to complete the drawing? |5 minute/shape |C|
 |9.|Do you prefer any shape for the machine?|Cuboidal| O|
 |10.|What should be the diameter of the pen holder?|3cm-6cm|C|
 |11.|What must be the source of energy for the machine?|Electricity| O|
 |12.|What features do you expect to have in the machine?|Light weight, A signal for completion of each drawing |O,F|
-|13.|On which surface patterns are drawn and of what size?|
-|14.|How the bot should be controlled?|
+|13.| On which surface patterns are drawn and of what size?|
+|14.| How the bot should be controlled?|Should be Automatically done when input is given|C|
 |15.|
 
 
@@ -27,12 +27,12 @@
 3) The machine should be automatic.
 4) It should be cuboidal in its shape.
 5) Electricity is the source of energy for the machine.
-6) It should be light weighted.
+6) It should be light-weighted.
 7) It should draw patterns on the surfaces of papers.
-8) Bot should be controlled with --------------
+8) Process should be automatically completed when the switch is ON and when the input is been programmed.
 
 ### Problem Definition Version 1.1
-    Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
+    Build a lightweight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable.
 
 ### CONSTRAINTS:
@@ -40,12 +40,12 @@
 2) Dimension within 1.5ft*1ft*1.5ft
 3) Drawing should be completed within 5 min.
 4) Diameter of the pen holder is within 3cm-6cm.
-5) Drawings are within ---------sized paper.
+5) Drawings are within A4-sized paper.
 
 ### Problem Definition Version 1.2
     Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable. It should cost less than Rs.4000., and within the dimension 1.5ft*1ft*1.5ft. Diameter of the pen holder be in 3cm-6cm.
-    Drawings are not more than the ----- sized papers and are completed in 5 min each.
+    Drawings are not more than the A4-sized papers and are completed in 5 min each.
 
 ### FUNCTIONS:
 1) Machine should draw the shapes like rectangle, square, circle.
@@ -54,7 +54,7 @@
 ### Problem Definition Version 1.3 
     Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable. It should cost less than Rs.4000., and within the dimension 1.5ft*1ft*1.5ft. Diameter of the pen holder be in 3cm-6cm.
-    Drawings are not more than the ----- sized papers and are completed in 5 min each. A signal is to be given when drawing is about to complete. Machine 
+    Drawings are not more than the A4 sized papers and are completed in 5 min each. A signal is to be given when drawing is about to complete. Machine 
     should draw the shapes like rectangles, squares and circles.
     
 
