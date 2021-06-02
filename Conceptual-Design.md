@@ -43,3 +43,7 @@
 |6|Indications|LED light|Speaker|LCD display|Buzzer|
 |7|Draw pattern|Pen|Marker|Pastels|Sketch pen|
 |8|Hold paper|Clip||||
+
+## Concept 1:
+
+
