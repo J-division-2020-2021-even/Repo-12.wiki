@@ -15,7 +15,7 @@
 |10.|What should be the diameter of the pen holder?|3cm-6cm|C|
 |11.|What must be the source of energy for the machine?|Electricity| O|
 |12.|What features do you expect to have in the machine?|Light weight, A signal for completion of each drawing |O,F|
-|13.| On which surface patterns are drawn and of what size?|
+|13.| On which surface patterns are drawn and of what size?| Paper,A4 sheet|O|
 |14.| How the bot should be controlled?|Should be Automatically done when input is given|C|
 |15.|
 
