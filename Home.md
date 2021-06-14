@@ -3,7 +3,7 @@
 ### WELCOMES YOU TO THE PROJECT !
 
 ### Design Team Information:
-### Instructor: Shri. Vinay Talageri
+
 ### TEAM INFO:
  |S.NO.|NAME|USN|ROLL NO.|PHONE NO.|
  |-----|----|---|--------|---------|
