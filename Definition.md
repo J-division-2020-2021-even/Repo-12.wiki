@@ -1,5 +1,8 @@
-## Need Statement: Patterns Drawing Bot
+## Need Statement:
 
+**A simple patterns drawing bot is to be made to draw attractive patterns in less time with ease.**
+
+### Objectives, Functions and Constraints
 
 |S.NO.|Questions|Answers|O/F/C|
 |-----|---------|-------|-----|
