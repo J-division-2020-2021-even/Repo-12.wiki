@@ -15,23 +15,7 @@
 ## Function Tree
 
 
- ### Pattern Drawing bot
-1.HANDLE PEN
-* Hold pen
-* Move pen
-* Orient pen in pen holder
-
-2.TAKE INPUT FROM USER
-
-3.HANDLE PAPER
-* Hold paper
-* check availability of paper
-* Orient papers
-
-4.INDICATIONS
-* Completion
-* Low battery
-
+ 
 ## Morphological Chart
 |Sl.No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
