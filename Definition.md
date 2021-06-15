@@ -32,7 +32,8 @@
 8) Process should be automatically completed when the switch is ON and when the input has been programmed.
 
 ### Problem Definition Version 1.1
-    Build a lightweight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
+   
+ Build a lightweight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable and it should be automatically completed when the switch is ON and when the input has been programmed. 
 
 ### CONSTRAINTS:
@@ -43,7 +44,8 @@
 5) Drawings are within A4-sized paper.
 
 ### Problem Definition Version 1.2
-    Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
+    
+Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable and it should be automatically completed when the switch is ON and when the input has been programmed. It should cost less than Rs.4000., and within the dimension 1.5ft*1ft*1.5ft. Diameter of the pen holder be in 3cm-6cm.
     Drawings are not more than the A4-sized papers and are completed in 5 min each.
 
@@ -52,7 +54,8 @@
 2) A signal is given when drawing is about to complete. 
 
 ### Problem Definition Version 1.3 
-    Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
+    
+Build a light weight cuboidal automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the 
     papers and should be portable and it should be automatically completed when the switch is ON and when the input has been programmed . It should cost 
     less than Rs.4000., and within the dimension 1.5ft*1ft*1.5ft. Diameter of the pen holder be in 3cm-6cm.Drawings are not more than the A4 sized papers 
     and are completed in 5 min each. A signal is to be given when drawing is about to complete. Machine should draw the shapes like rectangles, squares 
