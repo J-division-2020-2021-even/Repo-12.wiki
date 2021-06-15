@@ -31,10 +31,15 @@
 |7|Draw pattern|Pen|Marker|Pastels|Sketch pen|
 |8|Hold paper|Clip|Sticky board|Drawing board||
 
-## Concept 1:
+## Design 1:
 ![Mangesh](https://user-images.githubusercontent.com/83590877/122089997-ecaf7b80-ce24-11eb-9438-6f1ff596eee6.jpeg)
-## Concept 2:
+## Design 2:
 -![Darshan](https://user-images.githubusercontent.com/83590877/122090771-c50ce300-ce25-11eb-963d-3cc29c718df9.jpeg)
+##Design 3:
+![Kavya](https://user-images.githubusercontent.com/83590877/122092408-8415ce00-ce27-11eb-815e-90a17c0463b4.jpeg)
+## Design 4:
+![Divya](https://user-images.githubusercontent.com/83590877/122092482-998af800-ce27-11eb-98ce-e77bde3eca07.jpeg)
+
 
 
 
