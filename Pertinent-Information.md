@@ -6,9 +6,18 @@ are being extensively used in the field of education and entertainment.  Creatin
 
 ### Existing Solutions For Pattern Drawing Bot
 
-1) Arduino CNC Drawing machine: This machine is used to draw anything or design any mechanical part according to design program fed into their controller unit. They have stepper and servo motors to draw the designs as per the fed program. It is able to draw complex line drawings. The coordinates are uploaded to the machine controller by a separate program, the image file is transformed into software. Then the code is transferred to the microcontroller by which motor mechanism is instructed to draw the image.
+**1) Arduino CNC Drawing machine:**
 
-2) Drawing bot for Arduino: This drawing bot could draw the patterns which had got electronic items like Arduino UNO , geared 5V stepper, half size breadboard, USB micro cable, AA batteries, etc. The  hardware are M3 nut, screws, ball bearing Chassis, wheels, pen holder, etc. This drawing bot draws the square patterns with these functioning parts. 
- 
-   
- 
+![Drawing machine](https://images.app.goo.gl/mYPgJp7Zt8jdMuSS8)
+
+
+
+
+
+This machine is used to draw anything or design any mechanical part according to design program fed into their controller unit. They have stepper and servo motors to draw the designs as per the fed program. It is able to draw complex line drawings. The coordinates are uploaded to the machine controller by a separate program, the image file is transformed into software. Then the code is transferred to the microcontroller by which motor mechanism is instructed to draw the image.
+
+**2) Drawing bot for Arduino:**
+
+![Arduino](https://images.app.goo.gl/YjQ59pHuYfoDS7Mj6)
+
+ This drawing bot could draw the patterns which had got electronic items like Arduino UNO , geared 5V stepper, half size breadboard, USB micro cable, AA batteries, etc. The  hardware are M3 nut, screws, ball bearing Chassis, wheels, pen holder, etc. This drawing bot draws the square patterns with these functioning parts. 
