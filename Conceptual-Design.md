@@ -13,7 +13,9 @@
 
 
 ## Function Tree
-[PBD_FT]( <img width="1885" alt="PDB-FT" src="https://user-images.githubusercontent.com/83590877/122088264-3303db00-ce23-11eb-914b-f3f2e65cc582.png">)
+
+<img width="1885" alt="PDB-FT" src="https://user-images.githubusercontent.com/83590877/122088264-3303db00-ce23-11eb-914b-f3f2e65cc582.png">
+
 
 
  
