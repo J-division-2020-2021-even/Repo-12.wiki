@@ -32,6 +32,6 @@
 |8|Hold paper|Clip|Sticky board|Drawing board||
 
 ## Concept 1:
-## Concept 2:
+
 
 
