@@ -1,14 +1,15 @@
 # PUGH Chart
 ### Identified and Prioritised objectives
-1.
-2.
-3.
-4.
-5.
+Portability
+Cost
+Use of standard parts
+Ease of use
+Ease of installation
+Ease of maintenance
 
 ### Assign Weightage for the stated objectives
 |Objectives|Weightage|
 |----------|---------|
-
+|Portability|5|
 
 
