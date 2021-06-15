@@ -13,14 +13,14 @@ are being extensively used in the field of education and entertainment.  Creatin
 This machine is used to draw anything or design any mechanical part according to design program fed into their controller unit. They have stepper and servo motors to draw the designs as per the fed program. It is able to draw complex line drawings. The coordinates are uploaded to the machine controller by a separate program, the image file is transformed into software. Then the code is transferred to the microcontroller by which motor mechanism is instructed to draw the image.
 
 **2) Drawing bot for Arduino:**
- 
-![Arduino](https://i.pinimg.com/564x/a6/a1/f6/a6a1f65e6b86a01df20e500bece35a53.jpg)
+   
+![DIY](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9UxvzTn-ALXxUguelk9YvqvVn0rWiXNFjAA&usqp=CAU)
 
-
-
- This drawing bot could draw the patterns which had got electronic items like Arduino UNO , geared 5V stepper, half size breadboard, USB micro cable, AA batteries, etc. The  hardware are M3 nut, screws, ball bearing Chassis, wheels, pen holder, etc. This drawing bot draws the square patterns with these functioning parts.
+  
+This drawing bot could draw the patterns which had got electronic items like Arduino UNO , geared 5V stepper, half size breadboard, USB micro cable, AA batteries, etc. The  hardware are M3 nut, screws, ball bearing Chassis, wheels, pen holder, etc. This drawing bot draws the square patterns with these functioning parts.
 
  **DIY Machine**:
-  ![DIY](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9UxvzTn-ALXxUguelk9YvqvVn0rWiXNFjAA&usqp=CAU)
+  
+![Arduino](https://i.pinimg.com/564x/a6/a1/f6/a6a1f65e6b86a01df20e500bece35a53.jpg)
 
 
