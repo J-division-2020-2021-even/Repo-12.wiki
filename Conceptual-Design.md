@@ -36,13 +36,13 @@
 |Sl.No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1|Hold pen|Mechanical arm|Gripper Belt|Edge clampimg|Robotic clamp|
-|2|Take input|Button|Mobile app|-|-|
+|2|Take input|Button|Mobile app|Photoresistor|-|
 |3|Movement of pen holder|DC motor|Stepper motor|Servo motor|Capper|
 |4|Base|Wooden|Metallic|Fiber||
 |5|Sense paper|Infrared sensor|Proximity sensor|Ultrasonic sensor|Photoelectric sensor|
 |6|Indications|LED light|Speaker|LCD display|Buzzer|
 |7|Draw pattern|Pen|Marker|Pastels|Sketch pen|
-|8|Hold paper|Clip||||
+|8|Hold paper|Clip|Sticky board|Drawing board||
 
 ## Concept 1:
 
