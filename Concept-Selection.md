@@ -1,3 +1,3 @@
-### PUGH Chart
-# Identified and Prioritised bjectives
+# PUGH Chart
+### Identified and Prioritised objectives
 
