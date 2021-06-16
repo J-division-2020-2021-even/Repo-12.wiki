@@ -35,3 +35,9 @@
 |Design Idea No| Objective |Score given |Justification|
 |--------------|-----------|------------|-------------|
 |1|Portability|10|It is very easy to port as it is light weight| 
+|  |Cost|16|Cost of production found to be very less|
+|  |Use of standard parts|-8|The parts used are not much standard, easily available in market|
+|  |Ease of use|7|It is very easy to use, it has very simple operation|
+|  |Ease of installation|12|It is very easy to install the parts|
+|  | Ease of maintenance|4|Maintenance of whole machine is easy, as it has simple in construction|
+
