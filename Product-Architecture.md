@@ -8,6 +8,7 @@
 
 
 ### Interactions between the subsystems:
+  TABLE 1
   |Subfunction|Interaction|Yes/No|Justification|
   |-----------|-----------|------|-------------|
   ||Data|Yes|If paper is sensed, signal is sent to S2|
@@ -19,7 +20,8 @@
   |S1->S3|Material|No|No material is transfered directly or indirectly|
   ||Energy|Yes|The energy of the activated motor moves the arm|
   ||Spatial|Yes|Paper and the writing object will be held with clip|
-  
+
+  TABLE 2
    |Subfunction|Interaction|Yes/No|Justification|
    |-----------|-----------|------|-------------|
    ||Data|Yes|The data sent from the S1 is received as paper is held|
@@ -32,6 +34,7 @@
    ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
    ||Spatial|Yes|S2 and S3 are connected with mechanical support|
    
+TABLE 3
    |Subfunction|Interaction|Yes/No|Justification|
    |-----------|-----------|------|-------------|
    ||Data|Yes|The data sent from  S3 for process completion|
