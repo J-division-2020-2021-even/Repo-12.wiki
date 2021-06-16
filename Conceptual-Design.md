@@ -24,7 +24,8 @@
 |------|---------|------|------|------|------|
 |1|Hold pen|Mechanical arm|Gripper Belt|Edge clamp|Robotic clamp ![mech clamp](https://user-images.githubusercontent.com/83585234/122206116-a4449c00-cebe-11eb-876e-c640f3589298.jpeg)|
 |2|Take input|Button|Mobile app|
-|3|Movement of pen holder|DC motor|Stepper motor|Servo motor|Capper|
+|3|Movement of pen holder|DC motor![dc motor](https://user-images.githubusercontent.com/83585234/122210166-f8517f80-cec2-11eb-9f03-59d9fd804ef1.jpeg)
+|Stepper motor![stepper](https://user-images.githubusercontent.com/83585234/122210163-f687bc00-cec2-11eb-8e19-fa4c0c33b636.jpeg)|Servo motor![servo](https://user-images.githubusercontent.com/83585234/122210165-f7b8e900-cec2-11eb-8169-2c6f67fad26b.jpeg)|Capper|
 |4|Base|Wooden|Metallic|Fiber||
 |5|Sense paper|Infrared sensor|Proximity sensor|Ultrasonic sensor|Photoelectric sensor|
 |6|Indications|LED light|Speaker|LCD display|Buzzer|
