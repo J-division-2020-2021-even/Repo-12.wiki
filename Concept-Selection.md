@@ -18,11 +18,11 @@
 |Ease of maintenance|4|
 
 ### PUGH CHART
-|Objectives| Design 1| Design 2|Design 3| Design 4|
-|----------|--|--|--|--|
-|Portability|  |  |  |  |
-|Cost|  |  |  |  |
-|Use of standard parts|  |  |  |  |
+|Objectives| Design 1| Design 2|Design 3| Design 4| Design 5|
+|----------|--|--|--|--|--|
+|Portability| ++ | - | + |Datum  |-|
+|Cost|++  | - | + | Datum |+|
+|Use of standard parts| - |++  | - | Datum |+|
 |Ease of use|  |  |  |  |
 |Ease of installation|  |  |  |  |
 |Ease of maintenance|  |  |  |  |
