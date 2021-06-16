@@ -52,4 +52,11 @@
 |  |Ease of use|7|It is easy to use, not have complicated construction|
 |  |Ease of installation|6|It is not much difficult to install|
 |  |Ease of maintenance|8|It is not much difficult to maintain, as it has simple parts|
+|4 |Portability|-|Datum|
+|  |Cost|-|Datum|
+|  |Use of standard parts|-|Datum|
+|  |Ease of use|-|Datum|
+|  |Ease of installation|-|Datum|
+|  |Ease of maintenance|-|Datum|
+
 
