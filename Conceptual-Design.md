@@ -14,7 +14,8 @@
 
 ## Function Tree
 
-<img width="1885" alt="PDB-FT" src="https://user-images.githubusercontent.com/83590877/122206360-e837a100-cebe-11eb-9f4c-f77e769ea8fe.png">
+- 
+<img width="660" alt="PDB-FT" src="https://user-images.githubusercontent.com/83590877/122207194-7dd33080-cebf-11eb-8d13-0ce9e098939f.png">
 
 
 
