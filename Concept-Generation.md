@@ -49,5 +49,9 @@
 
 ![WhatsApp Image 2021-06-15 at 10 29 42 PM](https://user-images.githubusercontent.com/83585198/122252564-129e5400-cee9-11eb-9e7d-4ad57b3de67b.jpeg)
 
+## Design 6:
+![pencilsketchadjusted-6681455](https://user-images.githubusercontent.com/83590877/122260795-4d0bef00-cef1-11eb-9734-f0005b8da4d0.jpg)
+
+
 
 
