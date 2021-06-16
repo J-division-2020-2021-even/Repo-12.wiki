@@ -55,8 +55,9 @@ Build a light weight  automatic pattern drawing bot which can be operated connec
 2) A signal is given when drawing is about to complete. 
 3) The should hold the pen.
 4) The machine should hold the paper.
-5) The machine should sense the paper.
-6) The machine should work as fast as possible.
+5) Movement of arms.
+6) The machine should sense the paper.
+7) The machine should work as fast as possible.
 
 ### Problem Definition Version 1.3 
     
