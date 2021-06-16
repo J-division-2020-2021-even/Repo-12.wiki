@@ -23,12 +23,12 @@
 |Portability| ++ | - | + |Datum  |-|
 |Cost|++  | - | + | Datum |+|
 |Use of standard parts| - |++  | - | Datum |+|
-|Ease of use|  |  |  |  |
-|Ease of installation|  |  |  |  |
-|Ease of maintenance|  |  |  |  |
-|+ Score|  |  |  |  |
-|- Score|  |  |  |  |
-|Total|  |  |  |  |
+|Ease of use|  +|-  |+  | Datum |-|
+|Ease of installation|++  | -- | + | Datum |-|
+|Ease of maintenance| + | -- | ++ |Datum  |-|
+|+ Score| 49 | 16 | 34 | 0 |16|
+|- Score| 8 | 40 | 8 | 0 |22|
+|Total| 41 | -24 |26  |0  |-6|
  
-*The Best Concept Selected is 
+*The Best Concept Selected is Design 1
 ### JUSTIFICATION
