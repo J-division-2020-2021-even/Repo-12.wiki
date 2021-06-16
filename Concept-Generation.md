@@ -31,10 +31,14 @@
 |8|Hold paper|Clip|Sticky board|Drawing board||
 
 ## Design 1:
+
 ![Mangesh](https://user-images.githubusercontent.com/83590877/122089997-ecaf7b80-ce24-11eb-9438-6f1ff596eee6.jpeg)
 ## Design 2:
 
+![Kavya](https://user-images.githubusercontent.com/83585198/122251599-45941800-cee8-11eb-834a-434e0d38cc45.jpeg)
 ##Design 3:
+
+
 
 ## Design 4:
 
