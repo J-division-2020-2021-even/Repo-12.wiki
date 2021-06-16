@@ -58,5 +58,11 @@
 |  |Ease of use|-|Datum|
 |  |Ease of installation|-|Datum|
 |  |Ease of maintenance|-|Datum|
+|5 |Portability|-5|It is very difficult to port as it has very complicated in construction|
+|  |Cost|8|cost production of whole machine is very high|
+|  |Use of standard parts|8|Parts used are standard ones not available in local markets|
+|  |Ease of use|-7|Not much easy to use as it has buttons like construction|
+|  |Ease of installation|-6|Difficult to install, it has buttons|
+|  |Ease of maintenance|-4|Difficult to maintain the parts like buttons|
 
 
