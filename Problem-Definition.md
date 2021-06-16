@@ -14,7 +14,7 @@
 |6.|Should be the machine automatic or manual?| Automatic |O|
 |7.|Which color patterns you want the machine to draw?| Blue, Metallic grey, Red |O|
 |8.|How fast you want the machine to complete the drawing? |5 minute/shape |C|
-|9.|Do you prefer any shape for the machine?|Cuboidal| O|
+|9.|Do you prefer any shape for the machine?|Cuboidal| C|
 |10.|What should be the diameter of the pen holder?|3cm-6cm|C|
 |11.|What must be the source of energy for the machine?|Electricity| O|
 |12.|What features do you expect to have in the machine?|Light weight, A signal for completion of each drawing |O,F|
