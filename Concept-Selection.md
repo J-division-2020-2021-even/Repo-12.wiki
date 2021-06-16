@@ -46,4 +46,10 @@
 |  |Ease of use|-7|It is not much easy to use, as it has complicated parts|
 |  |Ease of installation|-12|It is very difficult to install|
 |  |Ease of maintenance|-8|It is very difficult to maintain|
+| 3|Portability|5|It is easy to handle, as it has simple in construction|
+|  |Cost|8|Cost of production is not found to be very high|
+|  |Use of standard parts|-8|parts are not much standard, available in markets|
+|  |Ease of use|7|It is easy to use, not have complicated construction|
+|  |Ease of installation|6|It is not much difficult to install|
+|  |Ease of maintenance|8|It is not much difficult to maintain, as it has simple parts|
 
