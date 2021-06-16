@@ -28,7 +28,7 @@
 |2|Take input|Button ![Button](https://user-images.githubusercontent.com/83590877/122214779-1d94bc80-cec8-11eb-90da-cb09819d9c20.jpg)|Mobile app ![Mobile app](https://user-images.githubusercontent.com/83590877/122214209-76b02080-cec7-11eb-9d36-2172cb8c7077.png)|
 |3|Movement of pen holder|DC motor![dc motor](https://user-images.githubusercontent.com/83585234/122210166-f8517f80-cec2-11eb-9f03-59d9fd804ef1.jpeg)|Stepper motor![stepper](https://user-images.githubusercontent.com/83585234/122210163-f687bc00-cec2-11eb-8e19-fa4c0c33b636.jpeg)|Servo motor![servo](https://user-images.githubusercontent.com/83585234/122210165-f7b8e900-cec2-11eb-8169-2c6f67fad26b.jpeg)|Gears ![Gear](https://user-images.githubusercontent.com/83590877/122216128-a6f8be80-cec9-11eb-9dbc-f86f932b2361.jpeg)|
 |4|Base|Wooden![wooden base](https://user-images.githubusercontent.com/83585234/122213379-83804480-cec6-11eb-97b3-01bdc0d35cc5.jpeg)|Metallic![metal base](https://user-images.githubusercontent.com/83585234/122213380-8418db00-cec6-11eb-864c-abcd2d2c492c.jpeg)|Fiber![fiber base](https://user-images.githubusercontent.com/83585234/122213383-84b17180-cec6-11eb-87b9-ce1826afa4e6.jpeg)||
-|5|Sense paper|Infrared sensor|Proximity sensor|Ultrasonic sensor|Photoelectric sensor|
+|5|Sense paper|Infrared sensor|Proximity sensor|Ultrasonic sensor![Ultrasonic](https://images.app.goo.gl/Zj3iVvasMYHAMER86)|Photoelectric sensor|
 |6|Indications|LED light![led light](https://images.app.goo.gl/3wN1AHuEZUQnruZu6)|Speaker|LCD display ![lcd](https://images.app.goo.gl/kiEQgBmaTufgQMeZ9) |Buzzer|
 |7|Draw pattern|Pen|Marker|Pastels|Sketch pen|
 |8|Hold paper|Clip|Sticky board|Drawing board||
