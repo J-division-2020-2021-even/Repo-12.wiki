@@ -29,10 +29,21 @@
    |-|-|-|-|
    ||Data|Yes|The arm mvement system is activated|
    |S2->S3|Material|No|No material is transfered from S2 to S3|
-   ||Energy|Yes|The energy of motor activation is received indirectly from S2 by S3|
+   ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
    ||Spatial|Yes|S2 and S3 are connected with mechanical support|
    
-
+   |Subfunction|Interaction|Yes/No|Justification|
+   |-----------|-----------|------|-------------|
+   ||Data|Yes|The data sent from  S3 for process completion|
+   |S3->S1|Material|No|No material is transfered from S3 to S1|
+   ||Energy|No|No energy from S3 is transferred to S1|
+   ||Spatial|Yes|Pen holder and paper clip are connected|
+   |-|-|-|-|
+   ||Data|Yes|The programmed data is received from S2|
+   |S3->S2|Material|N|From S3 t S2 there is no material transfer|
+   ||Energy|Yes|The energy of motor activation is is received from S2 |
+   ||Spatial|Yes|S3 and S2 are connected with mechanical support|
+   
   
    
   
