@@ -35,7 +35,7 @@
 ## Design 2:
 -![Darshan](https://user-images.githubusercontent.com/83590877/122090771-c50ce300-ce25-11eb-963d-3cc29c718df9.jpeg)
 ##Design 3:
-![Kavya](https://user-images.githubusercontent.com/83590877/122092408-8415ce00-ce27-11eb-815e-90a17c0463b4.jpeg)
+
 ## Design 4:
 ![design bot(divya)](https://user-images.githubusercontent.com/83585234/122171196-13a99400-ce9d-11eb-9829-e77e9d44122a.jpeg)
 
