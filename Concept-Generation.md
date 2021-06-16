@@ -36,7 +36,8 @@
 ## Design 2:
 
 ![Kavya](https://user-images.githubusercontent.com/83585198/122251599-45941800-cee8-11eb-834a-434e0d38cc45.jpeg)
-##Design 3:
+
+## Design 3:
 
 ![Divya](https://user-images.githubusercontent.com/83585198/122251928-93a91b80-cee8-11eb-810d-62a32ed3d091.jpeg)
 
