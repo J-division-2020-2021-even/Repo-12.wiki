@@ -23,7 +23,7 @@
 ## Morphological Chart
 |Sl.No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
-|1|Hold pen|Mechanical arm|Gripper Belt|Edge clampimg|Robotic clamp |
+|1|Hold pen|Mechanical arm|Gripper Belt|Edge clampimg|Robotic clamp ![mech clamp](https://user-images.githubusercontent.com/83585234/122206116-a4449c00-cebe-11eb-876e-c640f3589298.jpeg)|
 |2|Take input|Button|Mobile app|
 |3|Movement of pen holder|DC motor|Stepper motor|Servo motor|Capper|
 |4|Base|Wooden|Metallic|Fiber||
