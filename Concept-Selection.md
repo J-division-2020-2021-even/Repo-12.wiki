@@ -18,7 +18,7 @@
 |Ease of maintenance|4|
 
 ### PUGH CHART
-|Objectives|D1|D2|D3|D4|
+|Objectives| Design 1| Design 2|Design 3| Design 4|
 |----------|--|--|--|--|
 |Portability|  |  |  |  |
 |Cost|  |  |  |  |
