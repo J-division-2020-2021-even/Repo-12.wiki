@@ -38,8 +38,6 @@
 ##Design 3:
 ![Kavya](https://user-images.githubusercontent.com/83590877/122092408-8415ce00-ce27-11eb-815e-90a17c0463b4.jpeg)
 ## Design 4:
-![Divya](https://user-images.githubusercontent.com/83585198/122094379-bf190100-ce29-11eb-8acf-b6468cbdb629.png)
-
-
+![design bot(divya)](https://user-images.githubusercontent.com/83585234/122171196-13a99400-ce9d-11eb-9829-e77e9d44122a.jpeg)
 
 
