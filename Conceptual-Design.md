@@ -18,9 +18,6 @@
 
 
 
- 
-
-
 ## Morphological Chart
 |Sl.No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
@@ -30,7 +27,7 @@
 |4|Base|Wooden![wooden base](https://user-images.githubusercontent.com/83585234/122213379-83804480-cec6-11eb-97b3-01bdc0d35cc5.jpeg)|Metallic![metal base](https://user-images.githubusercontent.com/83585234/122213380-8418db00-cec6-11eb-864c-abcd2d2c492c.jpeg)|Fiber![fiber base](https://user-images.githubusercontent.com/83585234/122213383-84b17180-cec6-11eb-87b9-ce1826afa4e6.jpeg)||
 |5|Sense paper|Infrared sensor![infra](https://user-images.githubusercontent.com/83585234/122224344-a6642600-ced1-11eb-80e5-ba51c7189287.jpeg)|Proximity sensor![proximity](https://user-images.githubusercontent.com/83585234/122224326-a3693580-ced1-11eb-8f5e-573e89a93a47.jpeg)|Ultrasonic sensor![ultrasonic (2)](https://user-images.githubusercontent.com/83585234/122224335-a532f900-ced1-11eb-945c-ffad82d91576.jpeg)|photoelectric sensor![photoelectric](https://user-images.githubusercontent.com/83585234/122224339-a5cb8f80-ced1-11eb-9681-33c184ee49fb.jpeg)|
 |6|Indications|LED light![led light](https://images.app.goo.gl/3wN1AHuEZUQnruZu6)|Speaker|LCD display ![lcd](https://images.app.goo.gl/kiEQgBmaTufgQMeZ9) |Buzzer|
-|7|Draw pattern|Pen|Marker|Pastels|Sketch pen|
+|7|Draw pattern|Pen![pen](https://user-images.githubusercontent.com/83585234/122226332-82094900-ced3-11eb-91fd-020237a5f5c7.jpeg)|Marker![marker](https://user-images.githubusercontent.com/83585234/122226335-82a1df80-ced3-11eb-8dbe-36d63843d86f.jpeg)|Pastels![pastol](https://user-images.githubusercontent.com/83585234/122226323-803f8580-ced3-11eb-9837-0f6ab740dd2e.jpeg)|Sketch pen![sketch pen](https://user-images.githubusercontent.com/83585234/122226330-8170b280-ced3-11eb-9cc6-03fc9f110c15.jpeg)|
 |8|Hold paper|Clip|Sticky board|Drawing board||
 
 ## Design 1:
