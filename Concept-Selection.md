@@ -40,4 +40,10 @@
 |  |Ease of use|7|It is very easy to use, it has very simple operation|
 |  |Ease of installation|12|It is very easy to install the parts|
 |  | Ease of maintenance|4|Maintenance of whole machine is easy, as it has simple in construction|
+|2|Portability|-5|It is very difficult to port as it has complex parts|
+|  |Cost|-8|Cost of production found to be very high, it has complex parts|
+|  |Use of standard parts|16| The parts are very standard, not easily available in the market|
+|  |Ease of use|-7|It is not much easy to use, as it has complicated parts|
+|  |Ease of installation|-12|It is very difficult to install|
+|  |Ease of maintenance|-8|It is very difficult to maintain|
 
