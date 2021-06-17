@@ -11,10 +11,9 @@
 
 
 ### Subsystems involved:
-1. Input unit
-2. Arm movement unit
-3. Paper holding unit
-
+1. Power supplying unit
+2. Input unit
+3. Arm movement unit
 
 ### Interactions between the subsystems:
   TABLE 1
