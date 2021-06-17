@@ -1,5 +1,8 @@
 ### Clustering of Subsystems:
 
+![image](https://user-images.githubusercontent.com/83585198/122342520-5bdeba00-cf62-11eb-95bb-9d47e1631427.png)
+
+
 
 ### Subsystems involved:
 1. Input unit
