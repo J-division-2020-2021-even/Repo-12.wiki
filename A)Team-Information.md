@@ -6,7 +6,6 @@
 
 ### Design Team Information:
 
-### TEAM INFO:
 ### Instructor: Mr.Vinay Talageri
 ### Designers
  |S.NO.|NAME|USN|ROLL NO.|PHONE NO.|
