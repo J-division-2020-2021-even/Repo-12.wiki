@@ -26,6 +26,13 @@
   |S1->S3|Material|No|No material is transfered directly or indirectly|
   ||Energy|Yes|The energy of the activated motor moves the arm|
   ||Spatial|Yes|Paper and the writing object will be held with clip|
+  |-|-|-|-|
+  ||Data|No|The data is not sent directly|
+  |S1->S4|Material|No|No material is transfered directly or indirectly|
+  ||Energy|No|The energy is not transferred to casing||
+  ||Spatial|Yes|Paper and casing are interactive|
+  
+
 
   TABLE 2
    |Subfunction|Interaction|Yes/No|Justification|
@@ -35,10 +42,16 @@
    ||Energy|Yes|The energy of motor activation is received|
    ||Spatial|Yes|Paper sensing unit and input unit are connected|
    |-|-|-|-|
-   ||Data|Yes|The arm mvement system is activated|
-   |S2->S3|Material|No|No material is transfered from S2 to S3|
-   ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
-   ||Spatial|Yes|S2 and S3 are connected with mechanical support|
+   ||Data|Yes|The programmed data is received from S2|
+   |S3->S2|Material|No|From S3 t S2 there is no material transfer|
+   ||Energy|Yes|The energy of motor activation is is received from S2 |
+   ||Spatial|Yes|S3 and S2 are connected with mechanical support|
+   |-|-|-|-|
+   ||Data|No|No data transferred to the casing|
+   |S2->S4|Material|No|No material is transferred from S2 to S4|
+   ||Energy|No|The energy is not at all transferred to casing|
+   ||Spatial|Yes|S2 and S4 are connected|
+
    
 TABLE 3
    |Subfunction|Interaction|Yes/No|Justification|
@@ -47,8 +60,10 @@ TABLE 3
    |S3->S1|Material|No|No material is transfered from S3 to S1|
    ||Energy|No|No energy from S3 is transferred to S1|
    ||Spatial|Yes|Pen holder and paper clip are connected|
-   |-|-|-|-|
-   ||Data|Yes|The programmed data is received from S2|
-   |S3->S2|Material|N|From S3 t S2 there is no material transfer|
-   ||Energy|Yes|The energy of motor activation is is received from S2 |
-   ||Spatial|Yes|S3 and S2 are connected with mechanical support|
+   |-|-|-|-| |-|-|-|-|
+   ||Data|Yes|The arm mvement system is activated|
+   |S2->S3|Material|No|No material is transfered from S2 to S3|
+   ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
+   ||Spatial|Yes|S2 and S3 are connected with mechanical support|
+   
+   
