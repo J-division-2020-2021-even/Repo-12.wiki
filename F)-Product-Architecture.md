@@ -3,6 +3,7 @@
 ![product](https://user-images.githubusercontent.com/83585198/122540656-7722f580-d046-11eb-890b-d5d73b34d704.png)
 
 
+![product_arch](https://user-images.githubusercontent.com/83585198/122540954-c36e3580-d046-11eb-9ddf-a20b43316b9f.png)
 
 
 
