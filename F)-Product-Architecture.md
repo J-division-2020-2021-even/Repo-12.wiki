@@ -14,6 +14,7 @@
 1. Power supplying unit
 2. Input unit
 3. Arm movement unit
+4. Casing
 
 ### Interactions between the subsystems:
   TABLE 1
