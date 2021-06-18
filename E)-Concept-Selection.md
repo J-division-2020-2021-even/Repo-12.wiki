@@ -31,6 +31,7 @@
 |Total| 41 | -24 |26  |0  |-6|
  
 *The Best Concept Selected is Design 1
+![Mangesh](https://user-images.githubusercontent.com/83590877/122089997-ecaf7b80-ce24-11eb-9438-6f1ff596eee6.jpeg)
 ### JUSTIFICATION
 |Design Idea No| Objective |Score given |Justification|
 |--------------|-----------|------------|-------------|
