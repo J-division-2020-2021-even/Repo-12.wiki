@@ -5,10 +5,6 @@
 
 
 
-[product arch](https://user-images.githubusercontent.com/83585198/122540355-2f9c6980-d046-11eb-9fe8-5b1b50747e10.png)
-0-cf62-11eb-95bb-9d47e1631427.png)
-
-
 
 ### Subsystems involved:
 1. Power supplying unit
