@@ -57,13 +57,38 @@ TABLE 3
    |Subfunction|Interaction|Yes/No|Justification|
    |-----------|-----------|------|-------------|
    ||Data|Yes|The data sent from  S3 for process completion|
-   |S3->S1|Material|No|No material is transfered from S3 to S1|
+   |S3->S1|Material|No|No material is transferred from S3 to S1|
    ||Energy|No|No energy from S3 is transferred to S1|
    ||Spatial|Yes|Pen holder and paper clip are connected|
-   |-|-|-|-| |-|-|-|-|
-   ||Data|Yes|The arm mvement system is activated|
-   |S2->S3|Material|No|No material is transfered from S2 to S3|
+   |-|-|-|-| 
+   ||Data|Yes|The arm movement system is activated|
+   |S3->S2|Material|No|No material is transferred from S3 to S2|
    ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
    ||Spatial|Yes|S2 and S3 are connected with mechanical support|
+   |-|-|-|-| 
+   ||Data|No|The data is not at all transferred|
+   |S3->S4|Material|No|No material is transferred from S3 to S4|
+   ||Energy|No|No energy transmission found|
+   ||Spatial|Yes|S3 and S4 are connected|
+   
+   TABLE 4
+   |Subfunction|Interaction|Yes/No|Justification|
+   |-----------|-----------|------|-------------|
+   ||Data|No|The data is not transferred|
+   |S4->S1|Material|No|No material is transferred from S4 to S1|
+   ||Energy|No|No energy from S4 is transferred to S1|
+   ||Spatial|Yes|Paper and casing are connected|
+   |-|-|-|-| 
+   ||Data|No|There is no data transfer|
+   |S4->S2|Material|No|No material is transferred from S4 to S2|
+   ||Energy|No|The energy is not transferred to S2 from casing|
+   ||Spatial|Yes|S4 and S2 are connected with support|
+   |-|-|-|-| 
+   ||Data|No|The data is not at all transferred|
+   |S4->S3|Material|No|No material is transferred from S4 to S3|
+   ||Energy|No|No energy transmission found from casing|
+   ||Spatial|Yes|S4 and S3 are connected|
+   
+   
    
    
