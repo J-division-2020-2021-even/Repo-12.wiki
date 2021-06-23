@@ -34,8 +34,7 @@
 
 ![Mangesh](https://user-images.githubusercontent.com/83590877/122089997-ecaf7b80-ce24-11eb-9438-6f1ff596eee6.jpeg)
 ## Design 2:
-![Divya](https://user-images.githubusercontent.com/83585198/122251928-93a91b80-cee8-11eb-810d-62a32ed3d091.jpeg)
-
+![pencilsketchadjusted-6681455](https://user-images.githubusercontent.com/83590877/122260795-4d0bef00-cef1-11eb-9734-f0005b8da4d0.jpg)
 
 ## Design 3:
 ![Kavya](https://user-images.githubusercontent.com/83585198/122251599-45941800-cee8-11eb-834a-434e0d38cc45.jpeg)
@@ -48,5 +47,3 @@
 
 ![WhatsApp Image 2021-06-15 at 10 29 42 PM](https://user-images.githubusercontent.com/83585198/122252564-129e5400-cee9-11eb-9e7d-4ad57b3de67b.jpeg)
 
-## Design 6:
-![pencilsketchadjusted-6681455](https://user-images.githubusercontent.com/83590877/122260795-4d0bef00-cef1-11eb-9734-f0005b8da4d0.jpg)
