@@ -1,6 +1,7 @@
 ### Clustering of Subsystems:
 
 
+![Product](https://user-images.githubusercontent.com/83585198/123086599-3ad60780-d441-11eb-942d-817f8b4c2a2f.png)
 
 ![PRODUCT](https://user-images.githubusercontent.com/83585198/123086245-cd29db80-d440-11eb-8ca8-849e958d1268.png)
 
