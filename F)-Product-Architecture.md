@@ -1,8 +1,8 @@
 ### Clustering of Subsystems:
 
-![product](https://user-images.githubusercontent.com/83585198/122540656-7722f580-d046-11eb-890b-d5d73b34d704.png)
 
-![image](https://user-images.githubusercontent.com/83585198/122545465-7e003700-d04b-11eb-9d54-5f45fb04ea82.png)
+
+![PRODUCT](https://user-images.githubusercontent.com/83585198/123086245-cd29db80-d440-11eb-8ca8-849e958d1268.png)
 
 ### Subsystems involved:
 1. Power supplying unit
