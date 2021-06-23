@@ -8,7 +8,7 @@
 1. Power supplying unit
 2. Input unit
 3. Arm movement unit
-4. Casing
+
 
 ### Interactions between the subsystems:
   TABLE 1
@@ -24,10 +24,6 @@
   ||Energy|Yes|The energy of the activated motor moves the arm|
   ||Spatial|Yes|Paper and the writing object will be held with clip|
   |-|-|-|-|
-  ||Data|No|The data is not sent directly|
-  |S1->S4|Material|No|No material is transfered directly or indirectly|
-  ||Energy|No|The energy is not transferred to casing||
-  ||Spatial|Yes|Paper and casing are interactive|
   
 
 
@@ -44,11 +40,7 @@
    ||Energy|Yes|The energy of motor activation is is received from S2 |
    ||Spatial|Yes|S3 and S2 are connected with mechanical support|
    |-|-|-|-|
-   ||Data|No|No data transferred to the casing|
-   |S2->S4|Material|No|No material is transferred from S2 to S4|
-   ||Energy|No|The energy is not at all transferred to casing|
-   ||Spatial|Yes|S2 and S4 are connected|
-
+  
    
 TABLE 3
    |Subfunction|Interaction|Yes/No|Justification|
@@ -63,29 +55,5 @@ TABLE 3
    ||Energy|Yes|The energy of motor activation is given to S3 indirectly|
    ||Spatial|Yes|S2 and S3 are connected with mechanical support|
    |-|-|-|-| 
-   ||Data|No|The data is not at all transferred|
-   |S3->S4|Material|No|No material is transferred from S3 to S4|
-   ||Energy|No|No energy transmission found|
-   ||Spatial|Yes|S3 and S4 are connected|
-   
-   TABLE 4
-   |Subfunction|Interaction|Yes/No|Justification|
-   |-----------|-----------|------|-------------|
-   ||Data|No|The data is not transferred|
-   |S4->S1|Material|No|No material is transferred from S4 to S1|
-   ||Energy|No|No energy from S4 is transferred to S1|
-   ||Spatial|Yes|Paper and casing are connected|
-   |-|-|-|-| 
-   ||Data|No|There is no data transfer|
-   |S4->S2|Material|No|No material is transferred from S4 to S2|
-   ||Energy|No|The energy is not transferred to S2 from casing|
-   ||Spatial|Yes|S4 and S2 are connected with support|
-   |-|-|-|-| 
-   ||Data|No|The data is not at all transferred|
-   |S4->S3|Material|No|No material is transferred from S4 to S3|
-   ||Energy|No|No energy transmission found from casing|
-   ||Spatial|Yes|S4 and S3 are connected|
-   
-   
-   
-   
+  
+  
