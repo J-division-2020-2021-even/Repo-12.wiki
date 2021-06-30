@@ -5,4 +5,5 @@
 |2|Breadboard|White plastic|16.5* 0.85 *5.4cm:50g|1|100|
 |3|Resistors|Nichrome|9.2mm long|3|10*3|
 |4|Ultrasonic Sensor|Piezoelectric crystals|45.7mm lenght,21.3 width|1|75|
-|5|
+|5|LED RGB|Gallium Arsenide|12mm diameter|1|50|
+|6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40| 
