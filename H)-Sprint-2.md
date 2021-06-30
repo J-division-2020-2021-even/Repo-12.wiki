@@ -12,3 +12,4 @@
    
 ### Circuit Diagram
   
+![circuit](https://user-images.githubusercontent.com/83585198/123905399-e62a1380-d98f-11eb-8428-165395e302c5.png)
