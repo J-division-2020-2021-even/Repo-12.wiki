@@ -1,6 +1,5 @@
 ### Circuit Diagram
-
-
+![image](https://user-images.githubusercontent.com/83585231/123901332-5df44000-d988-11eb-9ec5-19ab7ee9f73c.png)
 
 
 ### Bill of materials
