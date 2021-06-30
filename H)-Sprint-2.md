@@ -9,3 +9,6 @@
   |5.|Connecting wires|copper|-|80||
   |6.|Bread board|-||1|60||
   |7.|L293D|-|-|2|240|-|
+   
+### Circuit Diagram
+  
