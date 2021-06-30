@@ -1,5 +1,11 @@
 
 ### Bill Of Materials
-  |S.No|Part Name|Material with which part is made up|Description about the part|Quantity required|Price|Fabricating process(if required)|
-  |----|---------|-----------------------------------|--------------------------------------------|-----|--------------------------------|
-  |1.|Arduino UNO|-|
+  |S.No|Part Name|Material with which part is made up|Description about the part|Quantity required|Price(in Rs.)|Fabricating process(if required)|
+  |----|---------|-----------------------------------|--------------------------|-----------------|-----|--------------------------------|
+  |1.|Arduino UNO|-|68.6mm*53.4mm|1|550|-|
+  |2.|Stepper motor|-|-|2|-|-|
+  |3.|Servo SG90|-|650rpm,5V|2||-|-|
+  |4.|Body covering|Plastic(thermosetting)|10cm*10cm*8cm|1|-|cutting|
+  |5.|Connecting wires|copper|-|80||
+  |6.|Bread board|-||1|60||
+  |7.|L293D|-|-|2|240|-|
