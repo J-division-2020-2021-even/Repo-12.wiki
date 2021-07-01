@@ -13,6 +13,5 @@
 |6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40| 
 
 ### Flow Chart
-[Power supply Unit Flowchart.docx](https://github.com/J-division-2020-2021-even/Repo-12/files/6746914/Power.supply.Unit.Flowchart.docx)
-
+blob:https://web.whatsapp.com/a44502cf-6ac1-413a-95ae-469e01489dce
 
