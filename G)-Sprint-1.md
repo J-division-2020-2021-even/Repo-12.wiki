@@ -13,5 +13,3 @@
 |6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40| 
 
 ### Flow Chart
-blob:https://web.whatsapp.com/a44502cf-6ac1-413a-95ae-469e01489dce
-
