@@ -9,6 +9,12 @@
   |5.|Connecting wires|copper||5m|80||
   |6.|Bread board|-||1|60||
   |7.|L293D|-|-|2|240|-|
+
+### 3D Model
+
+![ass](https://user-images.githubusercontent.com/83585198/124233731-c120d680-db30-11eb-9052-2716cc550bd0.png)
+
+
    
 ### Circuit Diagram
   
