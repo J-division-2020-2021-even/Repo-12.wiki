@@ -12,10 +12,12 @@
 
 ### 3D Model
 
-![ass](https://user-images.githubusercontent.com/83585198/124233731-c120d680-db30-11eb-9052-2716cc550bd0.png)
 
 
    
 ### Circuit Diagram
+![INPUT_PROJ_bb IMAGE](https://user-images.githubusercontent.com/83585198/124484648-46beb380-ddc9-11eb-9b3c-adf2ec7fed5f.png)
+
+
+
   
-![circuit](https://user-images.githubusercontent.com/83585198/123905399-e62a1380-d98f-11eb-8428-165395e302c5.png)
