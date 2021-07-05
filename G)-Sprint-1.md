@@ -13,5 +13,4 @@
 |6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40| 
 
 ### 3D Model
-![image](https://user-images.githubusercontent.com/83585231/124234042-2aa0e500-db31-11eb-8f69-d336c7bf3004.png)
-### Flow Chart
+![Power supply unit](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
