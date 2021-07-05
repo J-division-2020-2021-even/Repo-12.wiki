@@ -13,6 +13,7 @@
 ### 3D Model
 
 
+![image](https://user-images.githubusercontent.com/83585198/124485846-9ce02680-ddca-11eb-961d-e20001e9f9ca.png)
 
    
 ### Circuit Diagram
