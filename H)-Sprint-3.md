@@ -20,5 +20,10 @@
 ![INPUT_PROJ_bb IMAGE](https://user-images.githubusercontent.com/83585198/124484648-46beb380-ddc9-11eb-9b3c-adf2ec7fed5f.png)
 
 
+### Flow Chart
+
+![flow](https://user-images.githubusercontent.com/83585198/124541951-17975900-de40-11eb-8404-ed4886e900b0.png)
+
+
 
   
