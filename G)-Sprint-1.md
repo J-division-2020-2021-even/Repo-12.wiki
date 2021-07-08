@@ -10,8 +10,9 @@
 |3|Resistors|Nichrome|9.2mm long|3|10*3|
 |4|Ultrasonic Sensor|Piezoelectric crystals|45.7mm lenght,21.3 width|1|75|
 |5|LED RGB|Gallium Arsenide|12mm diameter|1|50|
-|6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40| 
+|6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40|
+### Flow chart 
 
 ### 3D Model
 ![Power supply unit](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
-### Flow chart
+
