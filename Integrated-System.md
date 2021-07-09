@@ -7,4 +7,9 @@
 | |Ultrasonic Sensors|Piezoelectric Crystals|1|75|
 | |LED RGB|Gallium Arsenide|1|50|
 | |Connecting Cables|Copper|8-10|40|
-|2.Input Unit|
+|2.Input Unit|Arduino Uno|-|1|550|
+| |Push bottons|-|2|-|
+| |LED|-|3|15|
+| |Body covering|Acrylic sheet|1| |
+| |Connecting wires|Copper|5m|80|
+| |Breadboard| |1|60|
