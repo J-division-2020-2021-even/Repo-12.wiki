@@ -17,8 +17,8 @@
 
    
 ### Circuit Diagram
-![INPUT_PROJ_bb IMAGE](https://user-images.githubusercontent.com/83585198/124484648-46beb380-ddc9-11eb-9b3c-adf2ec7fed5f.png)
 
+![image](https://user-images.githubusercontent.com/83585198/125041984-fd1ae500-e0b6-11eb-878e-df240bd2d84f.png)
 
 ### Flow Chart
 
