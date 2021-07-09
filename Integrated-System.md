@@ -13,3 +13,4 @@
 | |Body covering|Acrylic sheet|1| |
 | |Connecting wires|Copper|5m|80|
 | |Breadboard| |1|60|
+|3.Arm Movement Unit|
