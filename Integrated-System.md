@@ -14,3 +14,8 @@
 | |Connecting wires|Copper|5m|80|
 | |Breadboard| |1|60|
 |3.Arm Movement Unit|
+
+
+
+### FLOW CHART
+![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
