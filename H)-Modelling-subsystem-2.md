@@ -25,7 +25,6 @@
 ### Flow Chart
 ![image](https://user-images.githubusercontent.com/83585198/125054838-402f8500-e0c4-11eb-82db-b49d9e492cae.png)
 
-### Flow Chart-Arm movement
-![arm](https://user-images.githubusercontent.com/83585198/125162745-3468bf00-e1a7-11eb-98f9-5b64301d6b0b.png)
+
 
   
