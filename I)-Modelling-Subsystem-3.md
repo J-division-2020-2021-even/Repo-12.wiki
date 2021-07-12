@@ -6,7 +6,6 @@
 
 ### Flow Chart-Arm movement
 ![arm](https://user-images.githubusercontent.com/83585198/125162745-3468bf00-e1a7-11eb-98f9-5b64301d6b0b.png)
-
 ### Bill of Materials
 |Sl No.|Part Name|Materials with which the part is made of|Quantity|Price|
 |------|---------|----------------------------------------|--------|-----|
