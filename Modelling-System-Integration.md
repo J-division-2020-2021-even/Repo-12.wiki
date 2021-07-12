@@ -13,13 +13,11 @@
 | |Body covering|Acrylic sheet|1| |
 | |Connecting wires|Copper|5m|80|
 | |Breadboard| |1|60|
-|3.Arm Movement Unit|Belt|-|1|100|
+|3.Arm Movement Unit|Pen|Plastic|1|20|
 | |Pen Holder|MDF Board(Laser Cut)|1|80|
 | |Support Rods|Stainless steel|2|80|
-
-
-
-
+| |Stand|Steel Alloy|2|50|
+| |Base|Wood|1|50|
 
 ### FLOW CHART
 ![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
