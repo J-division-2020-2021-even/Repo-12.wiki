@@ -11,8 +11,9 @@
  
 ### 3D Model
 
+![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
 
-![image](https://user-images.githubusercontent.com/83585198/124485846-9ce02680-ddca-11eb-961d-e20001e9f9ca.png)
+
 
    
 ### Circuit Diagram
