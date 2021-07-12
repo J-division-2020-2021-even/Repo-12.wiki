@@ -8,5 +8,6 @@
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/1.jpeg)
 
 
-# Flow Chart -Arm Movement
 
+### Flow Chart-Arm movement
+![arm](https://user-images.githubusercontent.com/83585198/125162745-3468bf00-e1a7-11eb-98f9-5b64301d6b0b.png)
