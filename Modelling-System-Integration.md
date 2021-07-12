@@ -13,7 +13,11 @@
 | |Body covering|Acrylic sheet|1| |
 | |Connecting wires|Copper|5m|80|
 | |Breadboard| |1|60|
-|3.Arm Movement Unit|
+|3.Arm Movement Unit|Belt|-|1|100|
+| |Pen Holder|MDF Board(Laser Cut)|1|80|
+| |Support Rods|Stainless steel|2|80|
+
+
 
 
 
