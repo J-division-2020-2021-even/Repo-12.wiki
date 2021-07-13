@@ -1,9 +1,9 @@
  ## 3D Model:
+ ###  Power Supply Unit
+![image](https://user-images.githubusercontent.com/83585231/125454844-f9be8ccf-c3f6-4ac4-a999-6bbe5943fb71.png)
+
 ### Input Unit
 ![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
-
- ###  Power Supply Unit
-![image](https://user-images.githubusercontent.com/83585231/125453213-73ec4fef-267d-4915-97b0-b0d36ef2d308.png)
 
  ## Flow Chart:
 ### Power Supply Unit
