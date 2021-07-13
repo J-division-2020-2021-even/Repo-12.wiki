@@ -3,12 +3,9 @@
 ![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
 
  ###  Power Supply Unit
-![image](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
- 
- ### Arm Movement Unit
+![image](https://user-images.githubusercontent.com/83585231/125453213-73ec4fef-267d-4915-97b0-b0d36ef2d308.png)
 
-
-## Flow Chart:
+ ## Flow Chart:
 ### Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/124140889-84a89880-daa6-11eb-8a0d-1d8589662d8c.png)
 ### Input Unit
