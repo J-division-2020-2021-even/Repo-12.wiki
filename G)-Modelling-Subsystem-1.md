@@ -4,10 +4,14 @@
 ### Input Unit
 ![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
 ### Arm Movement Unit
+
+
 ## Flow Chart:
 ### Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/124140889-84a89880-daa6-11eb-8a0d-1d8589662d8c.png)
 ### Input Unit
+![image](https://user-images.githubusercontent.com/83585198/125054838-402f8500-e0c4-11eb-82db-b49d9e492cae.png)
+### Arm Movement Unit
 
 ### Circuit Diagram
 ![image](https://user-images.githubusercontent.com/83585231/123901332-5df44000-d988-11eb-9ec5-19ab7ee9f73c.png)
