@@ -1,9 +1,11 @@
-## 3D Model:
-### Power Supply Unit
-![Power supply unit](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
+ ## 3D Model:
 ### Input Unit
 ![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
-### Arm Movement Unit
+
+ ###  Power Supply Unit
+![image](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
+ 
+ ### Arm Movement Unit
 
 
 ## Flow Chart:
