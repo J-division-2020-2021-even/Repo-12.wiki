@@ -20,10 +20,10 @@
 ### Input Unit
 ![image](https://user-images.githubusercontent.com/83585198/125043644-c645ce80-e0b8-11eb-8bbe-c8e1903a581a.png)
 ### Arm Movement Unit
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/1.jpeg)
 
-
-
-### Bill of materials
+## Bill of materials:
+### Power Supply Unit
 |Sl.No|Part name|Materials with which the part is made of|Description about the part|Quantity|Price|
 |-----|---------|----------------------------------------|--------------------------|--------|-----|
 |1|Arduino Uno|-|Lenght-68.6mm,Width-53.4mm,Weight-25g|1|600|
@@ -32,8 +32,5 @@
 |4|Ultrasonic Sensor|Piezoelectric crystals|45.7mm lenght,21.3 width|1|75|
 |5|LED RGB|Gallium Arsenide|12mm diameter|1|50|
 |6|Connecting Cables|Copper|1mm,2mm,4mm|8-10|40|
-### Flow chart
- ![image](https://user-images.githubusercontent.com/83585231/124140889-84a89880-daa6-11eb-8a0d-1d8589662d8c.png)
-### 3D Model
-![Power supply unit](https://user-images.githubusercontent.com/83585231/124480904-5fc56580-ddc5-11eb-86c2-e1824e4834a2.jpg)
+### Input Unit
 
