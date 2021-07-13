@@ -18,6 +18,8 @@
 ### Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/123901332-5df44000-d988-11eb-9ec5-19ab7ee9f73c.png)
 ### Input Unit
+![image](https://user-images.githubusercontent.com/83585198/125043644-c645ce80-e0b8-11eb-8bbe-c8e1903a581a.png)
+### Arm Movement Unit
 
 
 
