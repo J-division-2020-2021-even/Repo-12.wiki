@@ -1,4 +1,10 @@
-### Bill of Materials
+## 3D Model:
+
+## FLOW CHART:
+![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
+## Circuit Diagram:
+
+## Bill of Materials
 |Sl.No.|Part Name|Material it is made of|Quantity|Price(Rs.)|
 |------|---------|----------------------|--------|----------|
 |1.Power Unit|Arduino Uno|-|1|600|
@@ -19,5 +25,4 @@
 | |Stand|Steel Alloy|2|50|
 | |Base|Wood|1|50|
 
-### FLOW CHART
-![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
+  
