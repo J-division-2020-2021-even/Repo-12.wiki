@@ -42,5 +42,12 @@
   |5.|Connecting wires|copper||5m|80||
   |6.|Bread board|-||1|60||
 ### Arm Movement Unit
- 
+ |Sl No.|Part Name|Materials with which the part is made of|Quantity|Price|
+|------|---------|----------------------------------------|--------|-----|
+|1|Pen|Plastic|1|20|
+|2|Pen Holder|MDF Board(Laser Cut)|1|80|
+|3|Support Rods|Stainless steel|2|80|
+|4|Stand|Steel Alloy|2|50|
+|5|Base|Wood|1|50|
+
 
