@@ -5,6 +5,13 @@
 ![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
 ### Arm Movement Unit
 
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder%20Mains.jpeg)
+
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder.jpeg)
+
+
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Top%20View.jpeg)
+
  ## Flow Chart:
 ### Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/124140889-84a89880-daa6-11eb-8a0d-1d8589662d8c.png)
