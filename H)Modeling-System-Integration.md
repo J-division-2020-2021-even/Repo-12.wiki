@@ -1,5 +1,7 @@
 ## 3D Model:
 
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Overall%20View.jpeg)
+
 ## FLOW CHART:
 ![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
 
