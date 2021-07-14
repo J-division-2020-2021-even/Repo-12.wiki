@@ -50,10 +50,13 @@
 ### Arm Movement Unit
  |Sl No.|Part Name|Materials with which the part is made of|Quantity|Price|
 |------|---------|----------------------------------------|--------|-----|
-|1|Pen|Plastic|1|20|
-|2|Pen Holder|MDF Board(Laser Cut)|1|80|
-|3|Support Rods|Stainless steel|2|80|
-|4|Stand|Steel Alloy|2|50|
-|5|Base|Wood|1|50|
-
+|1|Arduino UNO Mega 2560|-|1|1200|
+|2|Servo MOtor|-|1|115|
+|3|Stepper Motor|-|2|210|
+|4|Pen|Plastic|1|20|
+|5|Pen Holder|MDF Board(Laser Cut)|1|80|
+|6|Support Rods|Stainless steel|2|80|
+|7|Stand|Steel Alloy|2|50|
+|8|Base|Wood|1|50|
+|9|Connecting Wires|-|60|120|
 
