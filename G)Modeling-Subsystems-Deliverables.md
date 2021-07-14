@@ -51,7 +51,7 @@
  |Sl No.|Part Name|Materials with which the part is made of|Quantity|Price|
 |------|---------|----------------------------------------|--------|-----|
 |1|Arduino UNO Mega 2560|-|1|1200|
-|2|Servo MOtor|-|1|115|
+|2|Servo Motor|-|1|115|
 |3|Stepper Motor|-|2|210|
 |4|Pen|Plastic|1|20|
 |5|Pen Holder|MDF Board(Laser Cut)|1|80|
