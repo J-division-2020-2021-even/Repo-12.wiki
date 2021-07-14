@@ -33,3 +33,6 @@
 | |Stand|Steel Alloy|2|50|
 | |Base|Wood|1|50|
 | |Connecting Wires|-|60|120|
+| |Service Charges|-|-|200|
+
+Grand Total = 3545 INR.
