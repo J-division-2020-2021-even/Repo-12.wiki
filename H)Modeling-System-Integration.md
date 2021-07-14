@@ -35,4 +35,4 @@
 | |Connecting Wires|-|60|120|
 | |Service Charges|-|-|200|
 
-Grand Total = 3545 INR.
+Grand Total = 3545.00 INR.
