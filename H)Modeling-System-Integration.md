@@ -9,7 +9,7 @@
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/2.jpeg)
 
 ## Bill of Materials
-|Sl.No.|Part Name|Material it is made of|Quantity|Price(Rs.)|
+|Sl.No./Units|Part Name|Material it is made of|Quantity|Price(Rs.)|
 |------|---------|----------------------|--------|----------|
 |1.Power Unit|Arduino Uno|-|1|600|
 | |Breadboard|White Plastic|1|100|
@@ -24,9 +24,12 @@
 | |Connecting wires|Copper|5m|80|
 | |Breadboard| |1|60|
 |3.Arm Movement Unit|Pen|Plastic|1|20|
+| |Arduino UNO Mega 2560|-|1|1200|
+| |Servo Motor|-|1|115|
+| |Stepper Motor|-|2|210|
+| |Pen|Plastic|1|20|
 | |Pen Holder|MDF Board(Laser Cut)|1|80|
 | |Support Rods|Stainless steel|2|80|
 | |Stand|Steel Alloy|2|50|
 | |Base|Wood|1|50|
-
-  
+| |Connecting Wires|-|60|120|
