@@ -23,11 +23,10 @@
 | |Body covering|Acrylic sheet|1|200g| |
 | |Connecting wires|Copper|5m|35g|80|
 | |Breadboard| |1||60|
-|3.Arm Movement Unit|Pen|Plastic|1|20|
+|3.Arm Movement Unit|Pen|Plastic|1|15g|20|
 | |Arduino UNO Mega 2560|-|1|30g|1200|
 | |Servo Motor|-|1|25g|115|
 | |Stepper Motor|-|2|300g|210|
-| |Pen|Plastic|1|15g|20|
 | |Pen Holder|MDF Board(Laser Cut)|1|60g|80|
 | |Support Rods|Stainless steel|2|200g|80|
 | |Stand|Steel Alloy|2|60g|50|
