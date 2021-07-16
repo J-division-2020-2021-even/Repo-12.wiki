@@ -9,7 +9,7 @@
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder.jpeg)
 
-https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/servo%20motors.jpeg
+![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/servo%20motors.jpeg)
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Top%20View.jpeg)
 
