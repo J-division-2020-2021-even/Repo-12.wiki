@@ -17,7 +17,7 @@
 | |Ultrasonic Sensors|Piezoelectric Crystals|65g||75|
 | |LED RGB|Gallium Arsenide|1|2g|50|
 | |Connecting Cables|Copper|8-10||40|
-|2.Input Unit|Arduino Uno|-|1|550|
+|2.Input Unit|Arduino Uno|-|1|30g|550|
 | |Push bottons|-|2|30g|-|
 | |LED|-|3|5g|15|
 | |Body covering|Acrylic sheet|1|200g| |
