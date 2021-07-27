@@ -1,6 +1,6 @@
 ## 3D Model:
+![Design bot (1) image_11zon](https://user-images.githubusercontent.com/83585198/127110855-1aa1c6e6-4086-4e5f-a254-2f7dc2357918.jpeg)
 
-![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Overall%20View.jpeg)
 
 ## FLOW CHART:
 ![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
