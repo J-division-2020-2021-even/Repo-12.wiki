@@ -16,7 +16,8 @@
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Top%20View.jpeg)
 
-![belt_26 image_11zon](https://user-images.githubusercontent.com/83585198/127203177-5d902143-8ac2-4de7-a70c-cfa71e81df07.jpeg)
+![belt_26 image_11zon](https://user-images.githubusercontent.com/83585198/127204262-554b81f8-6356-40af-ba50-dff62e5bb60c.jpeg)
+
 
 ![cap1 (2) image_11zon](https://user-images.githubusercontent.com/83585198/127203858-bac5a66a-46ed-4e13-8fbb-618e0c14dc08.jpeg)
 
