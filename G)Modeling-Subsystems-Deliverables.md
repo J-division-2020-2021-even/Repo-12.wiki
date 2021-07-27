@@ -9,11 +9,17 @@
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder%20Mains.jpeg)
 
+
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder.jpeg)
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/servo%20motors.jpeg)
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Top%20View.jpeg)
+
+![belt_26 image_11zon](https://user-images.githubusercontent.com/83585198/127203177-5d902143-8ac2-4de7-a70c-cfa71e81df07.jpeg)
+
+
+
 
  ## Flow Chart:
 ### Power Supply Unit
