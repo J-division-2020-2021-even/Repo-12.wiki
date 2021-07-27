@@ -2,7 +2,9 @@
  ###  Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/125454844-f9be8ccf-c3f6-4ac4-a999-6bbe5943fb71.png)
 ### Input Unit
-![image](https://user-images.githubusercontent.com/83585198/125293335-ef789000-e340-11eb-84e4-fffb96026e26.png)
+![keypad image_11zon](https://user-images.githubusercontent.com/83585198/127202500-be100c67-8da0-483b-be4a-514b38dbe29d.jpeg)
+
+
 ### Arm Movement Unit
 
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/Pen%20Holder%20Mains.jpeg)
