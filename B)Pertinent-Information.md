@@ -16,8 +16,11 @@ The project gives the idea about the main components used in these kind of proje
 https://youtu.be/rsgMDhodtPg
 
 ![machine](https://content.instructables.com/ORIG/FD5/LZR5/IG6RSS0O/FD5LZR5IG6RSS0O.jpg?auto=webp&frame=1&width=350&fit=bounds&md=f6f604afb1011aa4dde6aa938931e8d6)
+2.
 
+The simple drawing robot which draws few patterns. The robot uses vibration to make awesome artwork, adjusting its pens to make new patterns and uses 1*AA battery 
 
+![drawing bot](https://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Scribblebot.jpg?v=1592895876)
 
 ## Common Components 
 |Sl.No|Componennts Used|Mechanism|Links|
