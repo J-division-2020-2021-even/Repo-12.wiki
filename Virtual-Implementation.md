@@ -5,5 +5,7 @@
 ## Power Supply Unit:
 ### Sensor
 ![image](https://user-images.githubusercontent.com/83585231/127513276-d4e8aabb-2866-4a2e-a295-11457043d303.png)
+### Servo Motor
+![image](https://user-images.githubusercontent.com/83585231/127514411-dcfeb093-df1d-4b67-a04b-73b2cafee8fa.png)
+
 ## Arm Movement Unit:
-### 
