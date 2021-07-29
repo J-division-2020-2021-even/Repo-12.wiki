@@ -31,4 +31,30 @@
 |8|Base|Wood|1|100g|500mm*500mm|50|
 |9|Connecting Wires|-|60|30g|-|120|
 
-## Bill f Materials of Entire System:
+## Bill of Materials of Entire System:
+|Sl.No./Units|Part Name|Material it is made of|Quantity|Weight|Price(Rs.)|
+|------------|---------|----------------------|--------|------|----------|
+|1.Power Unit|Arduino Uno|-|1|30g|600|
+| |Breadboard|White Plastic|1|35g|100|
+| |Resistors|Nichrome|3|4g|10*3|
+| |Ultrasonic Sensors|Piezoelectric Crystals|65g||75|
+| |LED RGB|Gallium Arsenide|1|2g|50|
+| |Connecting Cables|Copper|8-10||40|
+|2.Input Unit|Arduino Uno|-|1|30g|550|
+| |Push bottons|-|2|30g|-|
+| |LED|-|3|5g|15|
+| |Body covering|Acrylic sheet|1|200g| |
+| |Connecting wires|Copper|5m|35g|80|
+| |Breadboard| |1||60|
+|3.Arm Movement Unit|Pen|Plastic|1|15g|20|
+| |Arduino UNO Mega 2560|-|1|30g|1200|
+| |Servo Motor|-|1|25g|115|
+| |Stepper Motor|-|2|300g|210|
+| |Pen Holder|MDF Board(Laser Cut)|1|60g|80|
+| |Support Rods|Stainless steel|2|200g|80|
+| |Stand|Steel Alloy|2|60g|50|
+| |Base|Wood|1|100g|50|
+| |Connecting Wires|-|60|30g|120|
+| |Service Charges|-|-|-|200|
+
+Grand Total = 3745.00 INR.
