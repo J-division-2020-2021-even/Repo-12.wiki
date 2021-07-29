@@ -7,6 +7,7 @@
 are being extensively used in the field of education and entertainment.  Creating patterns for the productions is a skilled practice. Man has to perform this with great precision and accuracy. But it can be assigned to the bots which needs high degree of innovation , accuracy and creativity. research is to develop a robot which can draw desired patterns.
 
 ### Existing Solutions For Pattern Drawing Bot
+![image](https://open-source-gallery.org/wp-content/uploads/2014/05/large_IMG_9064.jpg)
 
 *1) Arduino CNC Drawing machine:*
 
