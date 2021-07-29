@@ -9,3 +9,5 @@
 ![image](https://user-images.githubusercontent.com/83585231/127514411-dcfeb093-df1d-4b67-a04b-73b2cafee8fa.png)
 
 ## Arm Movement Unit:
+### Side part
+![image](https://user-images.githubusercontent.com/83585231/127515121-32b75460-4479-481b-aea3-071a8ab38a26.png)
