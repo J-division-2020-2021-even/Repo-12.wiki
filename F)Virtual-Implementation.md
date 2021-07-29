@@ -18,5 +18,5 @@
 
 
 ## Circuit Diagram of Entire system:
-
+![numpad](https://user-images.githubusercontent.com/83585198/127538821-240c30e1-0906-4d56-a1bf-b56f9fbbcfd0.png)
 
