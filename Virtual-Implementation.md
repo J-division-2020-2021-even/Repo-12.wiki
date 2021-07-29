@@ -13,3 +13,6 @@
 ![image](https://user-images.githubusercontent.com/83585231/127515121-32b75460-4479-481b-aea3-071a8ab38a26.png)
 ### Slider
 ![image](https://user-images.githubusercontent.com/83585231/127515698-6a171829-748c-4c22-8264-b779455c9583.png)
+### Belt
+![image](https://user-images.githubusercontent.com/83585231/127516331-18e8f38c-cee2-4f32-a9b4-dd4ecb679ee4.png)
+
