@@ -26,6 +26,8 @@ The simple drawing robot which doodles few patterns. The robot uses vibration to
 ### 3.The AxiDraw
 
 The AxiDraw is a pen plotter, which is a type of simple robot. Its sole function is to guide a pen (or other implement mounted in the pen holder) along the set of vector lines, curves, and paths that you ask it to follow. Everything that the machine is ultimately capable of, such as drawing graphics, writing text, or signing documents, are expressions of this basic function. Available AxiDraw accessories include alternate pen holders, a tripod mount, a rigid mount that can be used instead of the pen slide, extended feet, extra clip easels, and magnetic work holding easels. 
+ 
+https://youtu.be/5492ZjivAQ0
 
 ![Axidraw](https://cdn.evilmadscientist.com/sites/axidraw/sea3_1920c.jpg)
 ## Common Components used: 
