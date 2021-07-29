@@ -1,4 +1,4 @@
-# Image 3D modelling of each Subsystem and Assembly of Entire System
+# Image 3D modelling of each Subsystem and Assembly of Entire System And Circuit Diagram
 ## Input Unit:
 ### Keypad
 ![image](https://user-images.githubusercontent.com/83585231/127507202-f50fb8d5-5fd1-49ed-9a83-9b42490fbae9.png)
@@ -15,4 +15,8 @@
 ![image](https://user-images.githubusercontent.com/83585231/127515698-6a171829-748c-4c22-8264-b779455c9583.png)
 ### Belt
 ![image](https://user-images.githubusercontent.com/83585231/127516331-18e8f38c-cee2-4f32-a9b4-dd4ecb679ee4.png)
+
+
+## Circuit Diagram of Entire system:
+
 
