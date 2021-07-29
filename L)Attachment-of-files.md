@@ -6,7 +6,8 @@
 * [BELT](https://drive.google.com/file/d/1NJP9M4atX5QkjbB2rbhExgRrGuEOVeL-/view?usp=sharing)
 * [SERVOMOTOR](https://drive.google.com/file/d/1BlFV0-L0rSWSqkvnBPU_Tia-gq8XMrki/view?usp=sharing)
 * [KEYPAD](https://drive.google.com/file/d/1G3AIcvPear3zXdB1bxzbH4n6pWXUpOXg/view?usp=sharing)
-
+* [SENSOR](https://drive.google.com/file/d/1R5Qk_NRhz8CH_lPkpiS4uaGYTtyShqx7/view?usp=sharing)
+* [PEN](https://drive.google.com/file/d/1X1Hwspvv-018wNhTzgSs34p6YC1J4m1x/view?usp=sharing)
 ### Zip file link:
 
 
