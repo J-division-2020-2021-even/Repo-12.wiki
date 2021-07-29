@@ -7,3 +7,5 @@
 ![arm](https://user-images.githubusercontent.com/83585198/125162745-3468bf00-e1a7-11eb-98f9-5b64301d6b0b.png)
 
 ## Flow Chart of Entire System:
+![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
+
