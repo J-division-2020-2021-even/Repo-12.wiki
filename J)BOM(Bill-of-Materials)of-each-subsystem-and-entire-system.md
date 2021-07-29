@@ -32,4 +32,3 @@
 |9|Connecting Wires|-|60|30g|-|120|
 
 ## Bill f Materials of Entire System:
-
