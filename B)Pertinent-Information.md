@@ -16,13 +16,19 @@ The project gives the idea about the main components used in these kind of proje
 https://youtu.be/rsgMDhodtPg
 
 ![machine](https://content.instructables.com/ORIG/FD5/LZR5/IG6RSS0O/FD5LZR5IG6RSS0O.jpg?auto=webp&frame=1&width=350&fit=bounds&md=f6f604afb1011aa4dde6aa938931e8d6)
-2.
 
-The simple drawing robot which draws few patterns. The robot uses vibration to make awesome artwork, adjusting its pens to make new patterns and uses 1*AA battery 
+### 2.Scrible Bot
+
+The simple drawing robot which doodles few patterns. The robot uses vibration to make awesome artwork, adjusting its pens to make new patterns and uses 1*AA battery 
 
 ![drawing bot](https://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Scribblebot.jpg?v=1592895876)
 
-## Common Components 
+### 3.The AxiDraw
+
+The AxiDraw is a pen plotter, which is a type of simple robot. Its sole function is to guide a pen (or other implement mounted in the pen holder) along the set of vector lines, curves, and paths that you ask it to follow. Everything that the machine is ultimately capable of, such as drawing graphics, writing text, or signing documents, are expressions of this basic function. Available AxiDraw accessories include alternate pen holders, a tripod mount, a rigid mount that can be used instead of the pen slide, extended feet, extra clip easels, and magnetic work holding easels. 
+
+![Axidraw](https://cdn.evilmadscientist.com/sites/axidraw/sea3_1920c.jpg)
+## Common Components used: 
 |Sl.No|Componennts Used|Mechanism|Links|
 |-----|----------------|---------|-----|
 |1|Arduino Uno|Linking various electrical and mechanical system| |
