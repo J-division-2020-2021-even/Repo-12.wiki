@@ -8,6 +8,9 @@
 * [KEYPAD](https://drive.google.com/file/d/1G3AIcvPear3zXdB1bxzbH4n6pWXUpOXg/view?usp=sharing)
 * [SENSOR](https://drive.google.com/file/d/1R5Qk_NRhz8CH_lPkpiS4uaGYTtyShqx7/view?usp=sharing)
 * [PEN](https://drive.google.com/file/d/1X1Hwspvv-018wNhTzgSs34p6YC1J4m1x/view?usp=sharing)
+* [STRIP](https://drive.google.com/file/d/17UxrlKOqs48EG5ZfQO3N0lyA26FLoD_r/view?usp=sharing)
+* [ASSEMBLY](https://drive.google.com/file/d/1DRh8PrRknrIzACfhDCAlUlakYvH4pn-r/view?usp=sharing)
+
 ### Zip file link:
 
 
