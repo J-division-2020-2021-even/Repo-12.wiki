@@ -19,7 +19,7 @@ https://youtu.be/rsgMDhodtPg
 
 ### 2.Scrible Bot
 
-The simple drawing robot which doodles few patterns. The robot uses vibration to make awesome artwork, adjusting its pens to make new patterns and uses 1*AA battery 
+The simple drawing robot which doodles few patterns. The robot uses vibration to make awesome artwork, adjusting its pens to make new patterns and uses 1*AA battery. Some of the components used to build this robot are Baseplate, cover, motor, 3 pen holders, 3 arm ends, 3 brushes, switch cover, 3 pens, screws, nuts.
 
 ![drawing bot](https://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Scribblebot.jpg?v=1592895876)
 
