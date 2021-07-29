@@ -9,6 +9,15 @@ are being extensively used in the field of education and entertainment.  Creatin
 ### Existing Solutions For Pattern Drawing Bot
 ![image](https://open-source-gallery.org/wp-content/uploads/2014/05/large_IMG_9064.jpg)
 
+### 1.Drawing Robot for Arduino
+      
+The project gives the idea about the main components used in these kind of projects like Arduino compatible for ease of programming, Stepper motors for accurate motion, as the project used wheels for the motion, 3D Printed for ease of customization, pen plotting information, etc.
+
+https://youtu.be/rsgMDhodtPg
+
 ![machine](https://content.instructables.com/ORIG/FD5/LZR5/IG6RSS0O/FD5LZR5IG6RSS0O.jpg?auto=webp&frame=1&width=350&fit=bounds&md=f6f604afb1011aa4dde6aa938931e8d6)
 
-http://bit.ly/OSTurtle
+
+
+
+
