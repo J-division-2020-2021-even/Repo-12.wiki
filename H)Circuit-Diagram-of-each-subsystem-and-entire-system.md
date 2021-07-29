@@ -7,3 +7,7 @@
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/1.jpeg)
 
 ## Circuit Diagram of Entire System:
+
+![numpad](https://user-images.githubusercontent.com/83585198/127538821-240c30e1-0906-4d56-a1bf-b56f9fbbcfd0.png)
+
+   
