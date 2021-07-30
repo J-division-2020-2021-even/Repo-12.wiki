@@ -4,7 +4,7 @@
 ### Input Unit
 ![Spectacular Waasa](https://user-images.githubusercontent.com/83585198/127609186-3104e36a-3f4b-43a5-a25d-d46202310b52.png)
 
-
+### Arm Movement Unit
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/1.jpeg)
 
 ## Circuit Diagram of Entire System:
