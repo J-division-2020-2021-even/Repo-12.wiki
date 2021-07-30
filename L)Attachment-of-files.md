@@ -18,5 +18,6 @@
 
 ### Zip file link:
 
+[3D model parts](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%203d%20files/Pattern%20bot%20assembly%20zip.zip)
 
-[Zip folder of all files ](https://drive.google.com/file/d/1PcfSVVti9J_e-dKGo0XOEQSFpfK_FlNn/view?usp=sharing)
+
