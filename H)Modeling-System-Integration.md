@@ -6,8 +6,10 @@
 ![final_flow](https://user-images.githubusercontent.com/83585198/125148895-1ffad700-e153-11eb-95ca-a12924153ff1.png)
 
 ## Circuit Diagram:
-![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/2.jpeg)
 
+![CIRCUIT](https://user-images.githubusercontent.com/83585198/127538821-240c30e1-0906-4d56-a1bf-b56f9fbbcfd0.png)
+
+   
 ## Bill of Materials
 |Sl.No./Units|Part Name|Material it is made of|Quantity|Weight|Price(Rs.)|
 |------------|---------|----------------------|--------|------|----------|
