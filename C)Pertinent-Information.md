@@ -34,9 +34,10 @@ https://youtu.be/5492ZjivAQ0
 ### 4.Mini Drawing Machine from Cardboard
  
 In this mini drawing machine attempt is to make a machine with a un-moving base and spinning layers. The spinning layers were to be stacked on top of one another with the ability to rotate in different directions. The drawing machine uses the components commonly available at home and very easy to make.
- https://youtu.be/lbESSWwEunw
- https://i.ytimg.com/vi/lbESSWwEunw/maxresdefault.jpg
-
+ 
+https://youtu.be/lbESSWwEunw
+![cardboard](https://i.ytimg.com/vi/lbESSWwEunw/maxresdefault.jpg)
+ 
 ## Common Components used: 
 |Sl.No|Componennts Used|Mechanism|
 |-----|----------------|---------|
