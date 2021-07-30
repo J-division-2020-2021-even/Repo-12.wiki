@@ -16,6 +16,6 @@
 ![image](https://user-images.githubusercontent.com/83585231/127516331-18e8f38c-cee2-4f32-a9b4-dd4ecb679ee4.png)
 
 ## Entire Assembly
-![Design bot (1) image_11zon](https://user-images.githubusercontent.com/83585198/127110855-1aa1c6e6-4086-4e5f-a254-2f7dc2357918.jpeg)
 
+![Screenshot (67)](https://user-images.githubusercontent.com/83585198/127622497-ead31a37-9189-440c-8af7-65d39ce998f8.png)
 
