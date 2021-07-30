@@ -17,8 +17,17 @@
 * [ASSEMBLY](https://drive.google.com/file/d/1DRh8PrRknrIzACfhDCAlUlakYvH4pn-r/view?usp=sharing)
 
 ### Zip file link:
+[3D Parts](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%203d%20files/parts%20inzip.zip)
 
-[3D model parts](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%203d%20files/Pattern%20bot%20assembly%20zip.zip)
 
-# 3D Model assembly
+# Assembly file:
+
+
+[3D assembly](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%203d%20files/Design%20bot%20assembly)
+
+
+
+
+
+
 
