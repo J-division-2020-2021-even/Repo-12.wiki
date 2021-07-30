@@ -2,9 +2,9 @@
 ### Power Supply Unit
 ![image](https://user-images.githubusercontent.com/83585231/123901332-5df44000-d988-11eb-9ec5-19ab7ee9f73c.png)
 ### Input Unit
+![Spectacular Waasa](https://user-images.githubusercontent.com/83585198/127609186-3104e36a-3f4b-43a5-a25d-d46202310b52.png)
 
-![CIRCUIT](https://www.the-diy-life.com/wp-content/uploads/2019/11/Circuit-4x4-Keypad-To-One-Arduino-Input.jpg)
-### Arm Movement Unit
+
 ![](https://github.com/J-division-2020-2021-even/Repo-12/blob/main/wiki%20images/1.jpeg)
 
 ## Circuit Diagram of Entire System:
