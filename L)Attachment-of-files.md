@@ -11,6 +11,7 @@
 * [STRIP](https://drive.google.com/file/d/17UxrlKOqs48EG5ZfQO3N0lyA26FLoD_r/view?usp=sharing)
 * [CAP1](https://drive.google.com/file/d/1AFP93JADZg7e9qlLj3F7UDnShXLNK40f/view?usp=sharing)
 * [CAP2](https://drive.google.com/file/d/1AFP93JADZg7e9qlLj3F7UDnShXLNK40f/view?usp=sharing)
+* [SIDE](https://drive.google.com/file/d/1N-a5U6opzKhloRx7a9SMYJX2k8QNngj1/view?usp=sharing)
 * [PEN CAP](https://drive.google.com/file/d/1WkdySdBnAPwsNMad1oXrpGrd7hEs-7AH/view?usp=sharing)
 * [WOODEN BASE](https://drive.google.com/file/d/1qfaT3t8JMOmUzUhb_hg39eLcY6iG_LZ-/view?usp=sharing)
 * [ASSEMBLY](https://drive.google.com/file/d/1DRh8PrRknrIzACfhDCAlUlakYvH4pn-r/view?usp=sharing)
